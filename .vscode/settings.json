@@ -1,0 +1,23 @@
+{
+    "python.terminal.useEnvFile": true,
+    "sqltools.connections": [
+        {
+            "pgOptions": {
+                "ssl": {
+                    "rejectUnauthorized": true,
+                    "ca": "F:\\Arquivos\\Ciência de Dados\\Trilha-IA\\Assistente-Corporativo\\prod-ca-2021.crt",
+                    "key": ""
+                }
+            },
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "aws-0-sa-east-1.pooler.supabase.com",
+            "port": 5432,
+            "driver": "PostgreSQL",
+            "name": "Supabase - Assistente Corporativo",
+            "database": "postgres",
+            "username": "dev_admin.hzdtgudrawmsbqkcvzuc",
+            "password": "us3rVsC@de2026"
+        }
+    ]
+}

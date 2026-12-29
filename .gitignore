@@ -17,3 +17,6 @@ Trilha-IA/
 # Ambientes virtuais Python
 .venv/
 venv
+
+#Outras Pastas
+Projetos_Terceiros/
